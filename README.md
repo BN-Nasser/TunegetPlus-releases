@@ -6,8 +6,8 @@
 
 **Download from YouTube and Spotify — video, audio, playlists and albums, with a real preview before anything is fetched.**
 
-[![Latest release](https://img.shields.io/github/v/release/BN-Nasser/TunegetPlus-releases?style=for-the-badge&color=f5a623)](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/BN-Nasser/TunegetPlus-releases/total?style=for-the-badge&color=f5a623)](https://github.com/BN-Nasser/TunegetPlus-releases/releases)
+[![Latest release](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/badges/latest-release.svg)](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest)
+[![Downloads](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/badges/downloads.svg)](https://github.com/BN-Nasser/TunegetPlus-releases/releases)
 
 [**<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icons/download.svg" width="18" height="18" alt=""> Download the latest release**](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) ·
 [<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> **Website / downloads**](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) ·
