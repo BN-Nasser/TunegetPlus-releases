@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="112" alt="Tuneget icon">
+<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icon.png" width="112" alt="Tuneget icon">
 
 # Tuneget
 
@@ -18,13 +18,13 @@
 
 ## Screenshots
 
-![Download](docs/screenshots/download_dark.png)
+![Download](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/download_dark.png)
 
 | Preview | Library |
 |---|---|
-| ![Preview](docs/screenshots/preview_dark.png) | ![Library](docs/screenshots/library_dark.png) |
+| ![Preview](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/preview_dark.png) | ![Library](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/library_dark.png) |
 
-![Settings](docs/screenshots/settings_dark.png)
+![Settings](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/settings_dark.png)
 
 ## Download
 
