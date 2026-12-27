@@ -55,4 +55,4 @@ tuneget --help
 This repository holds the public download files for Tuneget. The source code
 lives in a private repository.
 
-<img src="https://bn-counter.vercel.app/api/hit?site=tuneget-releases&pixel=1" width="1" height="1" alt="">
+<img src="https://bn-space.vercel.app/api/hit?site=tuneget-releases&pixel=1" width="1" height="1" alt="">
