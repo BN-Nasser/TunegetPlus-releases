@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icon.png" width="112" alt="Tuneget icon">
+<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icon.svg" width="112" alt="Tuneget icon">
 
 # Tuneget
 
@@ -10,6 +10,7 @@
 [![Downloads](https://img.shields.io/github/downloads/BN-Nasser/TunegetPlus-releases/total?style=for-the-badge&color=f5a623)](https://github.com/BN-Nasser/TunegetPlus-releases/releases)
 
 [**⬇ Download the latest release**](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) ·
+[🌐 **Website / downloads**](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) ·
 [**📦 All releases**](https://github.com/BN-Nasser/TunegetPlus-releases/releases)
 
 </div>
@@ -33,6 +34,13 @@
 | 🐧 **Linux — desktop / CLI** | [latest release](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) (`.deb`, Snap and standalone binaries) |
 | 🪟 **Windows — desktop / CLI** | [latest release](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) (`.exe`) |
 | 🤖 **Android** | [latest release](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) (APK) |
+
+### Linux — Snap / terminal
+
+```bash
+sudo snap install tuneget
+tuneget --help
+```
 
 ## What's inside
 
