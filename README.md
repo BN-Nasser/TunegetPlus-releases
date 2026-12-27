@@ -6,12 +6,9 @@
 
 **Download from YouTube and Spotify — video, audio, playlists and albums, with a real preview before anything is fetched.**
 
-[![Latest release](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/badges/latest-release.svg)](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest)
-[![Downloads](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/badges/downloads.svg)](https://github.com/BN-Nasser/TunegetPlus-releases/releases)
+[![Latest release](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/badges/latest-release.svg)](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) [![Downloads](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/badges/downloads.svg)](https://github.com/BN-Nasser/TunegetPlus-releases/releases)
 
-[**<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icons/download.svg" width="18" height="18" alt=""> Download the latest release**](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) ·
-[<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> **Website / downloads**](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) ·
-[**<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icons/package.svg" width="18" height="18" alt=""> All releases**](https://github.com/BN-Nasser/TunegetPlus-releases/releases)
+[**<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icons/download.svg" width="18" height="18" alt=""> Download the latest release**](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) · [<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> **Website / downloads**](https://github.com/BN-Nasser/TunegetPlus-releases/releases/latest) · [**<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/icons/package.svg" width="18" height="18" alt=""> All releases**](https://github.com/BN-Nasser/TunegetPlus-releases/releases)
 
 </div>
 
