@@ -16,11 +16,13 @@
 
 ## Screenshots
 
-<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/download_dark.png" width="860" alt="Download">
+<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/download-active.png" width="860" alt="Tuneget downloading a video with live progress, speed and ETA">
 
 | Preview | Library |
 |---|---|
 | ![Preview](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/preview_dark.png) | ![Library](https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/library_dark.png) |
+
+<img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/subtitles-chapters-active.png" width="860" alt="Subtitles and chapters tab adding subtitles and chapter names to an existing video">
 
 <img src="https://raw.githubusercontent.com/BN-Nasser/TunegetPlus-releases/main/docs/screenshots/settings_dark.png" width="860" alt="Settings">
 
